@@ -49,7 +49,7 @@ optdepends=(
         "xdg-desktop-portal-wlr: xdg-desktop-portal backend"
 )
 backup=(etc/sway/config)
-arch=("i686" "x86_64")
+arch=("aarch64")
 url="https://github.com/WillPower3309/swayfx"
 source=("swayfx-${pkgver}.tar.gz::${url}/archive/refs/tags/$pkgver.tar.gz"
         50-systemd-user.conf
