@@ -6,6 +6,10 @@ This repository provides an ARM64-compatible PKGBUILD for Arch Linux ARM users.
 
 The package was successfully built and tested on **Apple M1 running Asahi Linux with Arch Linux ARM**.
 
+## Screenshot
+
+![SwayFX running on Arch Linux ARM with Asahi Linux](assets/1.png)
+
 ## Features
 
 SwayFX extends the standard Sway compositor with additional visual effects:
